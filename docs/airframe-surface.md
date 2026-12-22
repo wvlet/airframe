@@ -30,7 +30,7 @@ Applications of Surface include:
   - For example, [airframe-codec](https://wvlet.org/airframe/docs/airframe-codec.html) Automatically generates code serialiation and deserizliation using Surface.
 - Dependency injection based on object shapes (e.g., [Airframe DI](https://wvlet.org/airframe/docs/airframe-di.html))
   - airframe-di detects dependent types using Surface
-- Surface can be an indentifer of object types and type aliases.
+- Surface can be an identifier of object types and type aliases.
 
 
 Initial design note: [Surface Design Document](https://docs.google.com/document/d/1U71rM6KmTaMWRdbA1MNL8MkMPi5ik4AIQyC7Er675-o/edit)
