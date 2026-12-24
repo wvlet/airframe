@@ -61,7 +61,7 @@ $ git pull
 $ ruby ./scripts/release.rb
 ```
 This step will update docs/release-noteds.md, push a new git tag to the GitHub, and
-create a new [GitHub relese note](https://github.com/wvlet/airframe/releases).
+create a new [GitHub release note](https://github.com/wvlet/airframe/releases).
 After that, the artifacts will be published to Sonatype (a.k.a. Maven Central). It usually takes 10-30 minutes. 
 
 Note: Do not create a new tag from GitHub release pages, because it will not trigger the GitHub Actions for the release.

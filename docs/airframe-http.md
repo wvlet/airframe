@@ -403,7 +403,7 @@ val router = RxRouter
   .andThen[MyApp]
 ```
 
-Using local variables inside filters will not work because the request processing will happen when Future[X] is evaluated, so we must use thead-local parmeter holder, which will be prepared for each request call.
+Using local variables inside filters will not work because the request processing will happen when Future[X] is evaluated, so we must use thread-local parameter holder, which will be prepared for each request call.
 
 
 ### CORS Filter

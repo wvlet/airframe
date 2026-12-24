@@ -31,7 +31,7 @@ Add airframe-codec to your dependency:
 libraryDependencies += "org.wvlet.airframe" %% "airframe-codec" % "(version)"
 ```
 
-`MessageCodec` will create a JSON encoder and decorder for your objects:
+`MessageCodec` will create a JSON encoder and decoder for your objects:
 ```scala
 import wvlet.airframe.codec.MessageCodec
 

@@ -3,7 +3,7 @@ id: airframe-control
 title: "airframe-control: Retry/Rate Control"
 ---
 
-airframe-control is a colleciton of libraries to manage control flows, that are especially useul for making remote API calls.
+airframe-control is a collection of libraries to manage control flows, that are especially useful for making remote API calls.
 For example, airframe-control has exponential back-off retry, jittering, circuit breaker, parallel task execution support, etc.
 
 - [Source Code at GitHub](https://github.com/wvlet/airframe/tree/main/airframe-control)
