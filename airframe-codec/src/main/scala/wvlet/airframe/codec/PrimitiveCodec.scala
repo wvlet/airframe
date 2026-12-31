@@ -307,7 +307,7 @@ object PrimitiveCodec {
     override def surface: Surface = Primitive.BigInt
 
     override def pack(p: Packer, v: BigInt): Unit = {
-      if (v.compareTo(BigInt(Long.MaxValue)) <= 0) {
+      if (v.isValidLong) {
         p.packLong(v.longValue)
       } else {
         p.packString(v.toString(10))
@@ -353,7 +353,7 @@ object PrimitiveCodec {
     override def surface: Surface = Primitive.BigInteger
 
     override def pack(p: Packer, v: java.math.BigInteger): Unit = {
-      if (v.compareTo(java.math.BigInteger.valueOf(Long.MaxValue)) <= 0) {
+      if (v.bitLength() <= 63) {
         p.packLong(v.longValue())
       } else {
         p.packString(v.toString(10))

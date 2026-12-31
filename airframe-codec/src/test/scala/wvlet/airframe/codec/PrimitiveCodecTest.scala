@@ -116,6 +116,30 @@ object PrimitiveCodecTest extends CodecSpec with PropertyCheck {
         bi0 shouldBe bi1
       }
     }
+
+    test("small bigint") {
+      forAll { (v: Long) =>
+        val bi0     = BigInt(Long.MinValue) + BigInt(v)
+        val msgpack = codec.toMsgPack(bi0)
+        val bi1     = codec.fromMsgPack(msgpack)
+        bi0 shouldBe bi1
+      }
+    }
+
+    test("bigint around the Long range limits") {
+      Seq(
+        BigInt(Long.MinValue) - 1,
+        BigInt(Long.MinValue),
+        BigInt(Long.MinValue) + 1,
+        BigInt(Long.MaxValue) - 1,
+        BigInt(Long.MaxValue),
+        BigInt(Long.MaxValue) + 1,
+        BigInt("-123456789012345678901234567890")
+      ).foreach { bi0 =>
+        val bi1 = codec.fromMsgPack(codec.toMsgPack(bi0))
+        bi0 shouldBe bi1
+      }
+    }
   }
 
   test("support BigInteger") {
@@ -132,6 +156,32 @@ object PrimitiveCodecTest extends CodecSpec with PropertyCheck {
         val bi0     = BigInteger.valueOf(Long.MaxValue).add(BigInteger.valueOf(v))
         val msgpack = codec.toMsgPack(bi0)
         val bi1     = codec.fromMsgPack(msgpack)
+        bi0 shouldBe bi1
+      }
+    }
+
+    test("small BigInteger") {
+      forAll { (v: Long) =>
+        val bi0     = BigInteger.valueOf(Long.MinValue).add(BigInteger.valueOf(v))
+        val msgpack = codec.toMsgPack(bi0)
+        val bi1     = codec.fromMsgPack(msgpack)
+        bi0 shouldBe bi1
+      }
+    }
+
+    test("BigInteger around the Long range limits") {
+      val minValue = BigInteger.valueOf(Long.MinValue)
+      val maxValue = BigInteger.valueOf(Long.MaxValue)
+      Seq(
+        minValue.subtract(BigInteger.ONE),
+        minValue,
+        minValue.add(BigInteger.ONE),
+        maxValue.subtract(BigInteger.ONE),
+        maxValue,
+        maxValue.add(BigInteger.ONE),
+        new BigInteger("-123456789012345678901234567890")
+      ).foreach { bi0 =>
+        val bi1 = codec.fromMsgPack(codec.toMsgPack(bi0))
         bi0 shouldBe bi1
       }
     }
