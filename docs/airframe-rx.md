@@ -74,7 +74,7 @@ For more interested readers, visit [ReactiveX](http://reactivex.io/) web page. Y
 
 ## Usage
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-rx_2.12/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-rx_2.12/)
+[![Maven Central](https://img.shields.io/maven-central/v/org.wvlet.airframe/airframe-rx_2.12)](https://central.sonatype.com/artifact/org.wvlet.airframe/airframe-rx_2.12)
 
 __build.sbt__
 

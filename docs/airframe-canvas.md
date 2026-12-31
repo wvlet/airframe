@@ -20,7 +20,7 @@ airframe-canvas is a successor of [xerial/larray](https://github.com/xerial/larr
 
 # Usage
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-canvas_2.12/badge.svg)](http://central.maven.org/maven2/org/wvlet/airframe/airframe-canvas_2.12/)
+[![Maven Central](https://img.shields.io/maven-central/v/org.wvlet.airframe/airframe-canvas_2.12)](https://central.sonatype.com/artifact/org.wvlet.airframe/airframe-canvas_2.12)
 
 **build.sbt**
 ```scala

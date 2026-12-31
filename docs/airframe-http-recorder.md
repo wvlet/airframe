@@ -18,7 +18,7 @@ With HttpRecorder, you can:
 
 **build.sbt**
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-http-recorder_2.12/badge.svg)](http://central.maven.org/maven2/org/wvlet/airframe/airframe-http-recorder_2.12/)
+[![Maven Central](https://img.shields.io/maven-central/v/org.wvlet.airframe/airframe-http-recorder_2.12)](https://central.sonatype.com/artifact/org.wvlet.airframe/airframe-http-recorder_2.12)
 ```scala
 libraryDependencies += "org.wvlet.airframe" %% "airframe-http-recorder" %% (version)
 ```

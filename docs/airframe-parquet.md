@@ -7,7 +7,7 @@ airframe-parquet is a library for reading and writing for Scala objects using Pa
 
 ## Usage
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-parquet_2.12/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-parquet_2.12/)
+[![Maven Central](https://img.shields.io/maven-central/v/org.wvlet.airframe/airframe-parquet_2.12)](https://central.sonatype.com/artifact/org.wvlet.airframe/airframe-parquet_2.12)
 
 **Note**: Starting from version 2025.1.21, airframe-parquet no longer requires explicit Hadoop dependencies for local file operations. It uses `NioInputFile`/`LocalOutputFile` which work with `java.nio.file.Path` directly. This dramatically reduces dependency size (85%+ reduction), simplifies usage, and ensures compatibility with JDK 25+.
 
