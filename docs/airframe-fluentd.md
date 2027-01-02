@@ -8,7 +8,7 @@ airframe-fluentd is a logging library for sending metrics to [Fluentd](https://w
 
 - Internally it uses [Fluency](https://github.com/komamitsu/fluency) as the fluentd client.
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-fluentd_2.12/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-fluentd_2.12/)
+[![Maven Central](https://img.shields.io/maven-central/v/org.wvlet.airframe/airframe-fluentd_2.12)](https://central.sonatype.com/artifact/org.wvlet.airframe/airframe-fluentd_2.12)
 
 ## Usage
 

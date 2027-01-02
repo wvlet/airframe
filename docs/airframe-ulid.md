@@ -47,7 +47,7 @@ ULIDs can be encoded as 128-bit values, using network-byte order (big-endian, MS
 
 ## Usage
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-ulid_2.12/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-ulid_2.12/)
+[![Maven Central](https://img.shields.io/maven-central/v/org.wvlet.airframe/airframe-ulid_2.12)](https://central.sonatype.com/artifact/org.wvlet.airframe/airframe-ulid_2.12)
 
 __build.sbt__
 ```scala

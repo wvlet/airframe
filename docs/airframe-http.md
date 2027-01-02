@@ -9,7 +9,7 @@ airframe-http is a library for creating REST HTTP web servers at ease. airframe-
 
 **build.sbt**
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-http-netty_3/badge.svg)](http://central.maven.org/maven2/org/wvlet/airframe/airframe-http-netty_3/)
+[![Maven Central](https://img.shields.io/maven-central/v/org.wvlet.airframe/airframe-http-netty_3)](https://central.sonatype.com/artifact/org.wvlet.airframe/airframe-http-netty_3)
 
 
 ```scala

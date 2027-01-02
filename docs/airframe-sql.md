@@ -3,7 +3,7 @@ id: airframe-sql
 title: "airframe-sql: SQL Parser"
 ---
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-sql_2.12/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-sql_2.12/)
+[![Maven Central](https://img.shields.io/maven-central/v/org.wvlet.airframe/airframe-sql_2.12)](https://central.sonatype.com/artifact/org.wvlet.airframe/airframe-sql_2.12)
 [![Latest version](https://index.scala-lang.org/wvlet/airframe/airframe/latest.svg?color=orange)](https://index.scala-lang.org/wvlet/airframe)
 
 [gitter-badge]: https://badges.gitter.im/Join%20Chat.svg

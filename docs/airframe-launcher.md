@@ -6,7 +6,7 @@ title: "airframe-launcher: Command-Line Program Launcher"
 *airframe-laucnher* is a handy command-line program launcher. 
 
 ## Usage
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-launcher_2.12/badge.svg)](http://central.maven.org/maven2/org/wvlet/airframe/airframe-launcher_2.12/)
+[![Maven Central](https://img.shields.io/maven-central/v/org.wvlet.airframe/airframe-launcher_2.12)](https://central.sonatype.com/artifact/org.wvlet.airframe/airframe-launcher_2.12)
 
 **build.sbt**
 

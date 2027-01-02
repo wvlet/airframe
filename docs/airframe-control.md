@@ -10,7 +10,7 @@ For example, airframe-control has exponential back-off retry, jittering, circuit
 
 # Usage
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-control_2.12/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-control_2.12/)
+[![Maven Central](https://img.shields.io/maven-central/v/org.wvlet.airframe/airframe-control_2.12)](https://central.sonatype.com/artifact/org.wvlet.airframe/airframe-control_2.12)
 
 __build.sbt__
 ```scala

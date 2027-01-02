@@ -9,7 +9,7 @@ airframe-surface enables reading type information, such as:
 
 ## Usage 
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-surface_2.12/badge.svg)](http://central.maven.org/maven2/org/wvlet/airframe/airframe-surface_2.12/)
+[![Maven Central](https://img.shields.io/maven-central/v/org.wvlet.airframe/airframe-surface_2.12)](https://central.sonatype.com/artifact/org.wvlet.airframe/airframe-surface_2.12)
 [![Scaladoc](http://javadoc-badge.appspot.com/org.wvlet.airframe/airframe-surface_2.12.svg?label=scaladoc)](http://javadoc-badge.appspot.com/org.wvlet.airframe/airframe-surface_2.12)
 
 **build.sbt**

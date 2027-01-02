@@ -10,7 +10,7 @@ title: "airframe-config: Application Config Flow"
 1. (optional) Override the configuration with Properties.
 1. Read the configuration with `config.of[X]` or bind it with Airframe DI. 
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-config_2.12/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-config_2.12/)
+[![Maven Central](https://img.shields.io/maven-central/v/org.wvlet.airframe/airframe-config_2.12)](https://central.sonatype.com/artifact/org.wvlet.airframe/airframe-config_2.12)
 
 ```scala
 libraryDependencies += "org.wvlet.airframe" %% "airframe-config" % "(version)"

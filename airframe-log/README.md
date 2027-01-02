@@ -14,7 +14,7 @@ airframe-log [![Latest version](https://index.scala-lang.org/wvlet/airframe/late
 
 ## Usage
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-log_2.12/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.wvlet.airframe/airframe-log_2.12/)
+[![Maven Central](https://img.shields.io/maven-central/v/org.wvlet.airframe/airframe-log_2.12)](https://central.sonatype.com/artifact/org.wvlet.airframe/airframe-log_2.12)
 
 ```scala
 libraryDependencies += "org.wvlet.airframe" %% "airframe-log" % "(version)"
